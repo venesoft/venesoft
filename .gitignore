@@ -1,0 +1,75 @@
+# Entorno y secretos
+.env
+.env.*
+!.env.example
+*.local
+appsettings.*.json
+!appsettings.json
+!appsettings.Example.json
+secrets.json
+*.secrets
+
+# Dependencias
+node_modules/
+vendor/
+bower_components/
+
+# .NET
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+*.user
+*.suo
+.vs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# PHP
+.phpunit.result.cache
+
+# Builds
+dist/
+build/
+out/
+publish/
+
+# Base de datos y backups
+*.sql
+*.sqlite
+*.sqlite3
+dump/
+backups/
+*.bak
+
+# Certificados y llaves
+*.pfx
+*.pem
+*.key
+*.crt
+id_rsa
+id_ed25519
+
+# Logs
+logs/
+*.log
+
+# SO e IDE
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+
+# Temporal POS
+tmp/
+temp/
+.cache/
+uploads/*
+!uploads/.gitkeep
+
+coverage/
+TestResults/

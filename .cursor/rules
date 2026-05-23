@@ -1,0 +1,8 @@
+# POS Restaurante
+
+- Dominio: mesas, comandas, cocina, caja, impresoras.
+- Stack: ver docs/SOURCE.md; seguir convenciones del código importado.
+- Nunca commitear .env, certificados SAT, dumps SQL.
+- Validar roles y precios en servidor.
+- Auditoría en anulaciones, descuentos, cierre de caja.
+- Cambios mínimos; español OK si el proyecto ya lo usa.
