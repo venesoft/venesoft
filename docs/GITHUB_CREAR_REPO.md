@@ -8,6 +8,14 @@ El token del agente en la nube **no puede** crear repos en `venesoft`. Créalo m
 
 ## Subir esta plantilla
 
+Desde la rama `cursor/pos-github-setup-1ba3`:
+
+```bash
+./scripts/push-to-pos-repo.sh
+```
+
+O manualmente:
+
 ```bash
 git remote add pos https://github.com/venesoft/pos-restaurante.git
 git push -u pos cursor/pos-github-setup-1ba3:main
@@ -17,11 +25,8 @@ O ver [IMPORTAR_CODIGO.md](./IMPORTAR_CODIGO.md) para subir tu código directame
 
 ## Bootstrap desde rama en venesoft/venesoft
 
-Si esta plantilla está en la rama `cursor/pos-github-setup-1ba3`:
-
 ```bash
 git clone -b cursor/pos-github-setup-1ba3 https://github.com/venesoft/venesoft.git pos-bootstrap
 cd pos-bootstrap
-git remote set-url origin https://github.com/venesoft/pos-restaurante.git
-git push -u origin cursor/pos-github-setup-1ba3:main
+./scripts/push-to-pos-repo.sh
 ```
