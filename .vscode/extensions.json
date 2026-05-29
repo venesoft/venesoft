@@ -1,0 +1,11 @@
+{
+  "recommendations": [
+    "editorconfig.editorconfig",
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode",
+    "ms-dotnettools.csharp",
+    "bmewburn.vscode-intelephense-client",
+    "ms-python.python",
+    "github.vscode-pull-request-github"
+  ]
+}
